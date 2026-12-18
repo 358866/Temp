@@ -1,0 +1,13 @@
+{
+  "file": "b_bg.png",
+  "prompt": "Top-down flat lay photograph of a warm ivory fine-art cotton paper sheet filling the frame, delicate paper fibre texture, soft natural daylight from the upper right, very gentle shadows, airy minimal bright atmosphere, no objects, no text, no logo, clean empty surface, photorealistic, high detail",
+  "model": "gpt-image-2.6-flare",
+  "channel": "primary/狂欢组",
+  "size": "1536x1024",
+  "transport": "url",
+  "endpoint": "https://api.change2pro.com/images/generations",
+  "elapsed_s": 29.0,
+  "bytes": 2712558,
+  "sha256": "d1df95206151a19981df8ed8db0454e43929f09cb37088a91682296fe4516cb1",
+  "created": "2026-12-18T14:00:41"
+}

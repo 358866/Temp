@@ -1,0 +1,13 @@
+{
+  "file": "c_bg.png",
+  "prompt": "Top-down flat lay photograph of a dark graphite brushed steel workbench surface filling the frame, cool metallic texture with subtle scratches, a moody deep red light glow coming from the right edge, cinematic industrial atmosphere, no objects, no text, no logo, clean empty surface, photorealistic, high detail",
+  "model": "gpt-image-2.6-flare",
+  "channel": "primary/狂欢组",
+  "size": "1536x1024",
+  "transport": "url",
+  "endpoint": "https://api.change2pro.com/images/generations",
+  "elapsed_s": 33.7,
+  "bytes": 3388062,
+  "sha256": "4812958bfc6f150faa7ee312540217ca3c73a6399e85474fb9d11ce8e9b63b64",
+  "created": "2026-12-18T14:01:15"
+}

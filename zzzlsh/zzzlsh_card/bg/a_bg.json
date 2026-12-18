@@ -1,0 +1,13 @@
+{
+  "file": "a_bg.png",
+  "prompt": "Top-down flat lay photograph of a matte black premium leather desk surface filling the frame, subtle warm golden light falling from the upper left creating a soft glow and gentle vignette, deep shadows, luxurious minimal mood, no objects, no text, no logo, clean empty surface, photorealistic, high detail",
+  "model": "gpt-image-2.6-flare",
+  "channel": "primary/狂欢组",
+  "size": "1536x1024",
+  "transport": "url",
+  "endpoint": "https://api.change2pro.com/images/generations",
+  "elapsed_s": 33.7,
+  "bytes": 3343741,
+  "sha256": "80d2b847fba6469858be4f95c0b81249c89078ce4a6ecfcecc6f1949ac47596e",
+  "created": "2026-12-18T14:00:12"
+}
